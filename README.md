@@ -70,7 +70,32 @@ Contributed as a developer on a multi-portal real estate management system, work
 
 
 Note: Company, Landlord, and Back Office portals require authorized login access.
+<h3 align="center">🌐 Featured Business Website — Sama Alras Technical Services</h3>
 
+<p align="center">
+  <a href="https://samalras-web-preview.sayyamhassan82.workers.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Live%20Website-Visit%20Project-2EAADC?style=for-the-badge&logo=googlechrome&logoColor=white" />
+  </a>
+</p>
+
+Developed a responsive business website for a Dubai-based technical services company, presenting its services, business information, and customer enquiry options through a professional web interface.
+
+**Key sections:**
+- Renovation and interior fit-out services
+- MEP and technical maintenance services
+- Cleaning and related services
+- Customer enquiries and quotation requests
+- Contact information and communication options
+
+**Project Type:** Business Website | Web Development | Responsive UI
+
+**Live Preview:** [Sama Alras Technical Services](https://samalras-web-preview.sayyamhassan82.workers.dev/)
+
+<p align="center">
+  <img src="sama-alras-home.png" width="32%" alt="Sama Alras Homepage" />
+  <img src="sama-alras-services.png" width="32%" alt="Sama Alras Services" />
+  <img src="sama-alras-contact.png" width="32%" alt="Sama Alras Contact Section" />
+</p>
 <h3 align="center">🛠️ Tech Stack</h3>
 
 Languages
